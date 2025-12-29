@@ -1,0 +1,22 @@
+src/
+  firebase.js
+  main.jsx
+  App.jsx
+  auth/
+    AuthProvider.jsx
+  pages/
+    Home.jsx
+    Login.jsx
+    Register.jsx
+    Profile.jsx
+    AdminProducts.jsx
+    Cart.jsx
+    Orders.jsx
+    OrderDetails.jsx
+  data/
+    products.js
+    orders.js
+    users.js
+  components/
+    Navbar.jsx
+    ProductCard.jsx
